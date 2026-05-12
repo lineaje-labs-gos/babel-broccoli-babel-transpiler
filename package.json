@@ -1,6 +1,6 @@
 {
   "name": "broccoli-babel-transpiler",
-  "version": "7.8.1",
+  "version": "7.8.1-lineaje-01",
   "description": "A Broccoli plugin which transpile ES6 to readable ES5 by using babel.",
   "main": "index.js",
   "files": [
@@ -17,7 +17,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/babel/broccoli-babel-transpiler.git"
+    "url": "https://github.com/lineaje-labs-gos/babel-broccoli-babel-transpiler"
   },
   "keywords": [
     "broccoli-plugin",
@@ -31,6 +31,12 @@
   ],
   "author": "nightire <nightire@very-geek.com> (http://very-geek.com/)",
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "bugs": {
     "url": "https://github.com/babel/broccoli-babel-transpiler/issues"
   },
